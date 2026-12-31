@@ -1,0 +1,6 @@
+/v1/*
+  Access-Control-Allow-Origin: *
+  X-Robots-Tag: noindex
+  X-Content-Type-Options: nosniff
+/stand.json
+  Access-Control-Allow-Origin: *
