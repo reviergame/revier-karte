@@ -1,0 +1,13 @@
+name = "revier-karte"
+compatibility_date = "2026-12-01"
+workers_dev = true
+preview_urls = false
+
+[assets]
+directory = "karte-fertig"
+html_handling = "auto-trailing-slash"
+not_found_handling = "none"
+
+# Keine Protokolle, sie enthielten IP-Adressen
+[observability]
+enabled = false
